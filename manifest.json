@@ -1,0 +1,17 @@
+{
+  "name": "Calendario Consum",
+  "short_name": "Calendario Consum",
+  "start_url": "/calendario-consum-pwa/Calendario_Consum_Mobile_V3.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fb923c",
+  "theme_color": "#fb923c",
+  "icons": [
+    {
+      "src": "Logo-CONSUM-Coop..jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
